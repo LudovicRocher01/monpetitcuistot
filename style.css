@@ -286,9 +286,6 @@ section.bloc { padding: 96px 0; }
 .coche.fait i::after { content: ""; width: 9px; height: 5px; border: 2px solid var(--papier); border-top: 0; border-right: 0; transform: rotate(-45deg) translate(1px, -1px); }
 .coche.fait span { text-decoration: line-through; color: var(--discret); }
 .coche em { margin-left: auto; font-style: normal; color: var(--discret); font-size: 0.85rem; }
-.semaine { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-bottom: 14px; }
-.semaine span { text-align: center; font-size: 0.72rem; font-weight: 700; color: var(--discret); padding: 8px 0; border-radius: 10px; background: var(--surface); }
-.semaine span.rempli { background: var(--cuivre-clair); color: var(--cuivre-fonce); }
 
 /* Écran verrouillé + Live Activity */
 .verrou {
